@@ -1,0 +1,1 @@
+ALPHABET_FOLDER = "data/gortina/alphabet/01_upper"
